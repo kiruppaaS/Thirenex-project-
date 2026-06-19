@@ -1,2 +1,0 @@
-# Thirenex-project-
-Data analytics 
